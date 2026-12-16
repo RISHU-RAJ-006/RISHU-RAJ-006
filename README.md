@@ -13,7 +13,7 @@
 ## 🙋‍♂️ About Me
 
 - 🎓 Learning JavaScript, React and Frontend Development
-- 💻 Interested in Web Development
+- 💻 Interested in Web Development & MERN Stack
 - 🛠️ Building personal web projects to improve my skills
 - 🚀 Working towards becoming a Frontend Developer
 
