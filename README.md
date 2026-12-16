@@ -83,15 +83,6 @@ A task manager built with React where you can add, view and manage your daily ta
 
 ---
 
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/singh-rishu-raj-0a789436b)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/___rishu006/)
-[![Email](https://img.shields.io/badge/Email-singhrishu0028@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhrishu0028@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-RISHU--RAJ--006-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RISHU-RAJ-006)
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -117,6 +108,18 @@ A task manager built with React where you can add, view and manage your daily ta
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
+
+
+
+ 
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/singh-rishu-raj-0a789436b)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/___rishu006/)
+[![Email](https://img.shields.io/badge/Email-singhrishu0028@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:singhrishu0028@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-RISHU--RAJ--006-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RISHU-RAJ-006)
+
+---
 
 ---
 
