@@ -46,7 +46,7 @@ A memory game where you repeat the growing sequence of colour flashes. The game 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
-  [🔗 Live Demo](https://rishu-raj-006.github.io/Simon-Says-Game/) · [📁 Source Code](https://github.com/RISHU-RAJ-006/Simon-Says-Game)[📁 Source Code](https://github.com/RISHU-RAJ-006/Simon-Says-Game)
+  [🔗 Live Demo](https://rishu-raj-006.github.io/Simon-Says-Game/) ·[📁 Source Code](https://github.com/RISHU-RAJ-006/Simon-Says-Game)
 
 ---
 
