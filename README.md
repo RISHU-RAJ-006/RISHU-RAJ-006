@@ -94,6 +94,7 @@ A task manager built with React where you can add, view and manage your daily ta
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RISHU-RAJ-006&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
+---
 ### ⚛️ Technologies I Use
 
 <div align="center">
@@ -121,7 +122,7 @@ A task manager built with React where you can add, view and manage your daily ta
 
 ---
 
----
+
 
 <div align="center">
 
