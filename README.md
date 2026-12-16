@@ -103,10 +103,35 @@ A task manager built with React where you can add, view and manage your daily ta
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RISHU-RAJ-006&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
+### ⚛️ Technologies I Use
+
+<div align="center">
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+</div>
+
 ---
 
 <div align="center">
 
-⭐ Thanks for visiting my profile!
+### 🙏 Thanks for visiting my profile!
+
+*If you like my work, drop a ⭐ on my repositories and let's connect.*
+
+**Keep Learning • Keep Building • Keep Growing 🚀**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="footer" width="100%" />
+
+</div>
+
+
 
 </div>
