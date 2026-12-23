@@ -68,7 +68,7 @@ A task manager built with React where you can add, view and manage your daily ta
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-[📁 Source Code](https://github.com/RISHU-RAJ-006/TODO-TASK-APPKICATION-IN-REACT.JS)
+[📁 Source Code](https://github.com/RISHU-RAJ-006/TODO-TASK-APPKICATION-IN-REACT.J.S)
 
 ---
 
@@ -84,8 +84,8 @@ A task manager built with React where you can add, view and manage your daily ta
   <a href="https://github.com/RISHU-RAJ-006/RANDOM-JOKE-">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=RISHU-RAJ-006&repo=RANDOM-JOKE-&theme=tokyonight&hide_border=true" alt="Random Joke Generator" />
   </a>
-  <a href="https://github.com/RISHU-RAJ-006/TODO-TASK-APPKICATION-IN-REACT.JS">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RISHU-RAJ-006&repo=TODO-TASK-APPKICATION-IN-REACT.JS&theme=tokyonight&hide_border=true" alt="To-Do App in React" />
+  <a href="https://github.com/RISHU-RAJ-006/TODO-TASK-APPKICATION-IN-REACT.J.S">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=RISHU-RAJ-006&repo=TODO-TASK-APPKICATION-IN-REACT.J.S&theme=tokyonight&hide_border=true" alt="To-Do App in React" />
   </a>
 </div>
 
@@ -121,7 +121,7 @@ A task manager built with React where you can add, view and manage your daily ta
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=violet&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=vscode&logoColor=white)
 
 </div>
 
